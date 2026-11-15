@@ -61,7 +61,7 @@ swift Scripts/render-brand.swift "$PWD"
 Webサイトでは、PNGを `public/images/projects/sta-icon.png` にコピーして表示できます。
 
 ```html
-<a href="https://github.com/h-kurashina/sta.">
+<a href="https://github.com/hina-kura49/sta.">
   <img src="/images/projects/sta-icon.png" alt="sta. — 学生向けドキュメント整理アプリ" width="96" height="96" style="border-radius: 22%;" />
 </a>
 ```
@@ -75,7 +75,7 @@ GitHubのREADMEでは相対パスで表示できます。
 他のリポジトリから直接参照する場合は、以下のURLを使えます。
 
 ```text
-https://raw.githubusercontent.com/h-kurashina/sta./main/Design/sta-logo.svg
+https://raw.githubusercontent.com/hina-kura49/sta./main/Design/sta-logo.svg
 ```
 
 ## ライセンス
