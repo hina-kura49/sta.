@@ -10,7 +10,7 @@
 
 ## 開く
 
-`Tagbum.xcodeproj` をXcodeで開き、`Tagbum` schemeを選んで実行します。表示名は **sta.** です。実機で動かす場合はSigning & Capabilitiesで自分のDevelopment Teamを設定し、Bundle Identifierを自分専用の一意な値（例: `com.yourname.sta`）に変更してください。仮の `com.tagbum.app` はそのままでは登録できない場合があります。
+`Tagbum.xcodeproj` をXcodeで開き、`Tagbum` schemeを選んで実行します。表示名は **sta.** です。Bundle Identifier は `io.github.hina-kura49.sta` です。フォークして実機で動かす場合は、Signing & Capabilities で自分の Development Team を選び、Bundle Identifier を自分専用の値（例: `com.yourname.sta`）に変えてください。
 
 Xcode 27ではシミュレーター画面はDevice Hubに表示されます。
 
